@@ -1,0 +1,56 @@
+/* Design Tokens - Srikrishna Portfolio (deep dark, low-chroma electronics blueprint) */
+/* Source: tokens.json — edit JSON, not this file. */
+
+:root {
+  --graphite-900: #05070A;
+  --graphite-800: #0D1218;
+  --graphite-700: #141B23;
+  --graphite-600: #1C2530;
+  --graphite-500: #24303C;
+  --slate-100: #E6EAF0;
+  --slate-200: #C8D2DE;
+  --slate-400: #9AA7B6;
+  --slate-500: #6E7F8F;
+  --signal-teal: #8FB2AC;
+  --signal-teal-trace: rgba(143, 178, 172, 0.14);
+  --signal-teal-pulse: rgba(143, 178, 172, 0.55);
+  --muted-red: #B96A6A;
+
+  --color-background: var(--graphite-900);
+  --color-foreground: var(--slate-100);
+  --color-card: var(--graphite-800);
+  --color-card-raised: var(--graphite-700);
+  --color-card-foreground: var(--slate-100);
+  --color-muted: var(--graphite-700);
+  --color-muted-foreground: var(--slate-400);
+  --color-border: var(--graphite-500);
+  --color-primary: var(--graphite-600);
+  --color-on-primary: var(--slate-100);
+  --color-secondary: var(--graphite-700);
+  --color-on-secondary: var(--slate-200);
+  --color-accent: var(--signal-teal);
+  --color-on-accent: var(--graphite-900);
+  --color-ring: var(--signal-teal);
+  --color-destructive: var(--muted-red);
+  --color-on-destructive: var(--graphite-900);
+  --color-particle: var(--slate-500);
+  --color-trace: var(--signal-teal-trace);
+  --color-pulse: var(--signal-teal-pulse);
+
+  --font-heading: "JetBrains Mono", monospace;
+  --font-body: "IBM Plex Sans", sans-serif;
+  --font-label: "JetBrains Mono", monospace;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+  --dur-slow: 500ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

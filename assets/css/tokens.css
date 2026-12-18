@@ -1,0 +1,88 @@
+/* Design Tokens — Srikrishna Portfolio V2.1
+   Direction: Dark kinetic brutalism, now dual-theme.
+   Light ("warm paper") is the default; dark is opt-in via [data-theme="dark"].
+   RGB triplets exist so rgba(var(--x-rgb), a) works in both themes and in canvas JS. */
+
+:root {
+  color-scheme: light;
+
+  --bg: #F2EFE7;
+  --bg-rgb: 242, 239, 231;
+  --bg-2: #E8E4D8;
+
+  --surface: #FBFAF6;
+  --surface-2: #F1EDE3;
+
+  --ink: #141416;
+  --ink-rgb: 20, 20, 22;
+  --ink-dim: #3A3A3F;
+  --muted: #5F5F68;
+
+  --line: rgba(20, 20, 22, 0.14);
+  --line-strong: rgba(20, 20, 22, 0.36);
+
+  --accent: #9A5006;
+  --accent-rgb: 154, 80, 6;
+  --accent-ink: #FFF8EC;
+  --accent-ink-rgb: 255, 248, 236;
+  --accent-soft: rgba(154, 80, 6, 0.10);
+
+  --dot-grid: rgba(20, 20, 22, 0.17);
+  --dot: rgba(20, 20, 22, 0.55);
+  --dot-accent: rgba(154, 80, 6, 0.9);
+
+  --font-display: "Archivo", "Arial Black", sans-serif;
+  --font-body: "Space Grotesk", system-ui, sans-serif;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+  --space-2xl: 96px;
+  --space-3xl: 140px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 700ms;
+
+  --container: 1280px;
+  --gutter: clamp(20px, 4vw, 56px);
+
+  /* System-arrow silhouette tinted to the theme accent
+     (SVG data URI keeps an instant, lag-free native-style cursor). */
+  --cur-arrow: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3E%3Cpath%20d='M3%202v17.2l4.6-4.1%202.7%206.1%202.9-1.3-2.7-6.1h6.3z'%20fill='%239A5006'%20stroke='%23F2EFE7'%20stroke-width='1.3'%20stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #070708;
+  --bg-rgb: 7, 7, 8;
+  --bg-2: #0C0C0E;
+
+  --surface: #131316;
+  --surface-2: #1A1A1E;
+
+  --ink: #F4F2EC;
+  --ink-rgb: 244, 242, 236;
+  --ink-dim: #C9C6BC;
+  --muted: #9C9CA6;
+
+  --line: rgba(244, 242, 236, 0.16);
+  --line-strong: rgba(244, 242, 236, 0.36);
+
+  --accent: #F5C56B;
+  --accent-rgb: 245, 197, 107;
+  --accent-ink: #070708;
+  --accent-ink-rgb: 7, 7, 8;
+  --accent-soft: rgba(245, 197, 107, 0.14);
+
+  --dot-grid: rgba(244, 242, 236, 0.14);
+  --dot: rgba(244, 242, 236, 0.55);
+  --dot-accent: rgba(245, 197, 107, 0.9);
+
+  --cur-arrow: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3E%3Cpath%20d='M3%202v17.2l4.6-4.1%202.7%206.1%202.9-1.3-2.7-6.1h6.3z'%20fill='%23F5C56B'%20stroke='%23070708'%20stroke-width='1.3'%20stroke-linejoin='round'/%3E%3C/svg%3E");
+}
